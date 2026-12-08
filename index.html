@@ -20,6 +20,7 @@
 		<link rel="stylesheet" href="css/ruleta.css">
 		<link rel="stylesheet" href="css/musica.css">
 		<link rel="stylesheet" href="css/pestanas.css">
+		<link rel="stylesheet" href="css/cartitas.css">
 		<link rel="stylesheet" href="css/colores.css">
 
 		<script>
@@ -162,6 +163,20 @@
 						<button type="button" id="btn-editar-secreto" class="btn-mini solo-admin">✏️ Editar textos</button>
 					</div>
 				</section>
+
+				<!-- Cartitas "Ábrelo cuando...": sobres para cada momento -->
+				<section class="extra revelar" id="cartitas-sec" aria-label="Ábrelo cuando">
+					<h2>Ábrelo cuando…</h2>
+					<p class="extra-sub">Un sobre para cada momento 💌</p>
+					<div class="cartitas-grid" id="cartitas-grid"></div>
+					<div class="cartita-lectura" id="cartita-lectura" aria-live="polite">
+						<div class="cartita-papel">
+							<button type="button" class="cartita-cerrar" id="cartita-cerrar" aria-label="Cerrar carta">✕</button>
+							<h3 class="cartita-titulo" id="cartita-titulo"></h3>
+							<p class="cartita-texto" id="cartita-texto"></p>
+						</div>
+					</div>
+				</section>
 			</div>
 
 			<!-- ============ 3) LO QUE VIENE ============ -->
@@ -210,6 +225,7 @@
 		<script src="js/contador.js"></script>
 		<script src="js/broma.js"></script>
 		<script src="js/ruleta.js"></script>
+		<script src="js/cartitas.js"></script>
 		<script src="js/pestanas.js"></script>
 		<script src="js/musica.js"></script>
 		<script type="module" src="js/extras.js"></script>
