@@ -1,0 +1,69 @@
+/* =========================================================
+   Orden de la portada  ->  css/orden.css
+   Agrupa las secciones en 3 bloques: Nosotros / Para ti / Lo que viene
+   ========================================================= */
+
+.grupo{
+    margin-top:56px;
+}
+
+.grupo:first-child{
+    margin-top:40px;
+}
+
+/* Título de bloque: letra manuscrita con líneas que se desvanecen a los lados */
+.grupo-titulo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    max-width:520px;
+    margin:0 auto;
+    font-size:clamp(1.5rem, 5.5vw, 1.9rem);
+    color:var(--rosa-oscuro);
+    line-height:1;
+}
+
+.grupo-titulo::before,
+.grupo-titulo::after{
+    content:"";
+    flex:1;
+    height:2px;
+    border-radius:2px;
+    opacity:0.45;
+}
+
+.grupo-titulo::before{
+    background:linear-gradient(90deg, transparent, currentColor);
+}
+
+.grupo-titulo::after{
+    background:linear-gradient(270deg, transparent, currentColor);
+}
+
+/* Espacio entre el título del bloque y su primera sección */
+.grupo > .grupo-titulo + section{
+    margin-top:26px;
+}
+
+/* El hero ya no necesita tanto aire arriba */
+.grupo .hero{
+    padding-top:0;
+}
+
+/* Menú con 7 botones: en PC se reparten 4 + 3, centrados */
+@media (min-width:700px){
+    nav ul{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        max-width:720px;
+    }
+
+    nav ul li{
+        flex:0 0 calc(25% - 9px);
+    }
+
+    .grupo{
+        margin-top:72px;
+    }
+}
