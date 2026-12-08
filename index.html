@@ -18,6 +18,8 @@
 		<link rel="stylesheet" href="css/orden.css">
 		<link rel="stylesheet" href="css/broma.css">
 		<link rel="stylesheet" href="css/ruleta.css">
+		<link rel="stylesheet" href="css/musica.css">
+		<link rel="stylesheet" href="css/pestanas.css">
 		<link rel="stylesheet" href="css/colores.css">
 
 		<script>
@@ -88,8 +90,16 @@
 
 		<main>
 
+			<!-- Pestañas: muestran un bloque a la vez para que la página no sea tan larga -->
+			<div class="pestanas" id="pestanas" role="tablist" aria-label="Secciones">
+				<button type="button" class="pestana activa" role="tab" data-grupo="g-nosotros" aria-selected="true"><span>💞</span>Nosotros</button>
+				<button type="button" class="pestana" role="tab" data-grupo="g-para-ti" aria-selected="false"><span>🎁</span>Para ti</button>
+				<button type="button" class="pestana" role="tab" data-grupo="g-viene" aria-selected="false"><span>✨</span>Lo que viene</button>
+			</div>
+
+
 			<!-- ============ 1) NOSOTROS ============ -->
-			<div class="grupo">
+			<div class="grupo" id="g-nosotros">
 				<h2 class="grupo-titulo revelar">Nosotros</h2>
 
 				<section class="hero revelar">
@@ -122,7 +132,7 @@
 			</div>
 
 			<!-- ============ 2) PARA TI ============ -->
-			<div class="grupo">
+			<div class="grupo" id="g-para-ti">
 				<h2 class="grupo-titulo revelar">Para ti</h2>
 
 				<section class="frases revelar">
@@ -155,7 +165,7 @@
 			</div>
 
 			<!-- ============ 3) LO QUE VIENE ============ -->
-			<div class="grupo">
+			<div class="grupo" id="g-viene">
 				<h2 class="grupo-titulo revelar">Lo que viene</h2>
 
 				<!-- Estado del día, pregunta del día y planes juntos (solo los dos, con la llave 🔑) -->
@@ -200,6 +210,8 @@
 		<script src="js/contador.js"></script>
 		<script src="js/broma.js"></script>
 		<script src="js/ruleta.js"></script>
+		<script src="js/pestanas.js"></script>
+		<script src="js/musica.js"></script>
 		<script type="module" src="js/extras.js"></script>
 		<script type="module" src="js/foto.js"></script>
 		<script type="module" src="js/aviso.js"></script>
