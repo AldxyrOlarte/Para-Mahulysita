@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#D45793">
     <title>Galería de Fotos 💖</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/galeria.css">
 </head>
 <body>
@@ -12,11 +16,21 @@
 <header>
     <h1>Galería de Fotos con el Amor de mi vida <span class="latido">❤️</span></h1>
     <p>Capturando momentos inolvidables</p>
-    <a href="../index.html" class="btn-regresar">← Regresar al Inicio</a>
+    <p class="total"></p>
+    <div class="acciones">
+        <a href="../index.html" class="btn-regresar">← Regresar al inicio</a>
+        <button id="btn-entrar" class="btn-accion" type="button">Entrar con Google</button>
+        <button id="btn-subir" class="btn-accion destacado" type="button" hidden>＋ Añadir fotos</button>
+        <button id="btn-salir" class="btn-accion" type="button" hidden>Salir</button>
+    </div>
+    <p id="estado" class="estado" role="status"></p>
 </header>
 
 <main>
     <section class="galeria" aria-label="Galería de fotos">
+
+        <!-- Tip: agrega data-leyenda="Texto" a cualquier botón para mostrar una frase al abrir la foto.
+             Ejemplo: <button class="foto" ... data-leyenda="Nuestro primer paseo"> -->
 
         <button class="foto" type="button" aria-label="Abrir foto 1">
             <img src="../img/juntos1.jpeg" alt="Nosotros juntos, foto 1" loading="lazy">
@@ -57,6 +71,23 @@
     <p>Hecho con mucho amor 💕</p>
 </footer>
 
-<script src="../js/galeria.js"></script>
+<!-- Diálogo para añadir fotos -->
+<dialog id="dialogo-subir" aria-labelledby="titulo-subir">
+    <form method="dialog" id="form-subir">
+        <h2 id="titulo-subir">Añadir fotos</h2>
+        <div id="previas" class="previas"></div>
+        <label for="leyenda-nueva">Frase para estas fotos (opcional)</label>
+        <input id="leyenda-nueva" type="text" maxlength="120" placeholder="Ej: Nuestro paseo del domingo">
+        <p id="progreso" class="progreso" role="status"></p>
+        <div class="botones-dialogo">
+            <button type="button" id="cancelar-subida" class="btn-sec">Cancelar</button>
+            <button type="submit" id="publicar" class="btn-pri">Publicar</button>
+        </div>
+    </form>
+</dialog>
+
+<input id="selector" type="file" accept="image/*" multiple hidden>
+
+<script type="module" src="../js/galeria.js"></script>
 </body>
 </html>
