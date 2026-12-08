@@ -3,7 +3,7 @@
    Script normal (sin módulos): no depende de Firebase.
 
    DOS TIPOS DE CANCIONES:
-   1) Las tuyas (Thiago): archivos .mp3 en la carpeta  music/
+   1) Las tuyas (Thiago): archivos .mp3 en la carpeta  musica/
       y escritas en la lista LISTA de abajo.
    2) Las de ella: con el botón "➕ Agregar canciones" elige
       archivos de su celular. Se guardan en SU navegador
@@ -19,9 +19,9 @@
        t = título, a = artista, d = dedicatoria (opcional),
        src = ruta del archivo (desde la carpeta principal del sitio).
        Escribe el nombre EXACTO del archivo, con mayúsculas y la extensión.
-       Ejemplo:  src: "music/mi-cancion.mp3"                              */
+       Ejemplo:  src: "musica/mi-cancion.mp3"                              */
     var LISTA = [
-        { t: "Nuestra canción", a: "Thiago", d: "Esta es para ti, mi amor 💗", src: "music/cancion.mp3" }
+        { t: "Nuestra canción", a: "Thiago", d: "Esta es para ti, mi amor 💗", src: "musica/cancion.mp3" }
     ];
 
     // true = intenta empezar sola al abrir la página (después de la broma).
@@ -291,7 +291,7 @@
         estado(false);
         intentos++;
         if (intentos >= pistas.length || !hayBuena()) {
-            aviso("No pude reproducir «" + p.t + "». Revisa que el archivo esté en la carpeta music/ y que el nombre sea igual 🎶");
+            aviso("No pude reproducir «" + p.t + "». Revisa que el archivo esté en la carpeta musica/ y que el nombre sea igual 🎶");
             queria = false;
             intentos = 0;
             pintarLista();
