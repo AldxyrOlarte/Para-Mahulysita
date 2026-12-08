@@ -14,6 +14,9 @@
 		<link rel="stylesheet" href="css/extras.css">
 		<link rel="stylesheet" href="css/foto.css">
 		<link rel="stylesheet" href="css/juntos.css">
+		<!-- NUEVOS: orden de la portada y broma de entrada -->
+		<link rel="stylesheet" href="css/orden.css">
+		<link rel="stylesheet" href="css/broma.css">
 
 		<script>
 			(function () {
@@ -40,10 +43,21 @@
 	</head>
 	<body>
 
+		<!-- Pantalla de bienvenida + broma (la lógica está en js/broma.js) -->
 		<div id="intro" class="intro">
-			<div class="intro-corazon" aria-hidden="true">💗</div>
-			<p class="intro-texto">Mi amor, esta página<br>tiene algo nuevo para ti…</p>
-			<button type="button" class="intro-btn" onclick="abrirIntro()">Descúbrelo ✨</button>
+			<div class="intro-corazon" id="intro-emoji" aria-hidden="true">💗</div>
+			<p class="intro-texto" id="intro-texto">Mi amor, esta página<br>tiene algo nuevo para ti…</p>
+
+			<div class="intro-zona">
+				<button type="button" class="intro-btn" id="intro-btn">Descúbrelo ✨</button>
+			</div>
+
+			<div class="broma" id="broma" aria-live="polite">
+				<p class="broma-titulo" id="broma-titulo">Un momento…</p>
+				<p class="broma-linea" id="broma-linea"></p>
+				<div class="broma-barra" aria-hidden="true"><div class="broma-relleno" id="broma-relleno"></div></div>
+				<p class="broma-pct" id="broma-pct">0%</p>
+			</div>
 		</div>
 
 		<div class="fondo" aria-hidden="true">
@@ -59,88 +73,103 @@
 
 			<nav aria-label="Menú principal">
 				<ul>
-					<li class="animar" style="--d:.55s"><a href="pag/pqtm.html"><span class="icono">💌</span>Por qué te amo</a></li>
-					<li class="animar" style="--d:.7s"><a href="pag/carta.html"><span class="icono">✉️</span>Carta</a></li>
-					<li class="animar" style="--d:.85s"><a href="pag/minijuego.html"><span class="icono">🎮</span>Minijuego</a></li>
-					<li class="animar" style="--d:1s"><a href="pag/galeria.html"><span class="icono">📸</span>Galería</a></li>
-					<li class="animar" style="--d:1.15s"><a href="pag/cuaderno.html"><span class="icono">📖</span>Cuaderno</a></li>
-					<li class="animar" style="--d:1.3s"><a href="pag/sorpresas.html"><span class="icono">🎁</span>Sorpresas</a></li>
-					<li class="animar" style="--d:1.45s"><a href="pag/historia.html"><span class="icono">📖</span>Historia</a></li>
+					<li class="animar" style="--d:.55s"><a href="pag/historia.html"><span class="icono">🕰️</span>Historia</a></li>
+					<li class="animar" style="--d:.65s"><a href="pag/galeria.html"><span class="icono">📸</span>Galería</a></li>
+					<li class="animar" style="--d:.75s"><a href="pag/cuaderno.html"><span class="icono">📖</span>Cuaderno</a></li>
+					<li class="animar" style="--d:.85s"><a href="pag/pqtm.html"><span class="icono">💌</span>Por qué te amo</a></li>
+					<li class="animar" style="--d:.95s"><a href="pag/carta.html"><span class="icono">✉️</span>Carta</a></li>
+					<li class="animar" style="--d:1.05s"><a href="pag/sorpresas.html"><span class="icono">🎁</span>Sorpresas</a></li>
+					<li class="animar" style="--d:1.15s"><a href="pag/minijuego.html"><span class="icono">🎮</span>Minijuego</a></li>
 				</ul>
 			</nav>
 		</header>
 
 		<main>
 
-			<!-- Mensaje secreto: el texto se edita desde la página (botón 🔑 del pie) -->
-			<section class="extra revelar" id="secreto-sec" aria-label="Mensaje secreto">
-				<h2>Un secretito 🤫</h2>
-				<p class="extra-sub">Es solo para ti, toca el botón</p>
-				<button type="button" id="btn-secreto" class="btn-extra">Tócame 💗</button>
-				<div id="secreto-caja" class="secreto-caja">
-					<p id="secreto-texto" class="secreto-texto"></p>
-				</div>
-				<div>
-					<button type="button" id="btn-editar-secreto" class="btn-mini solo-admin">✏️ Editar textos</button>
-				</div>
-			</section>
+			<!-- ============ 1) NOSOTROS ============ -->
+			<div class="grupo">
+				<h2 class="grupo-titulo revelar">Nosotros</h2>
 
-			<section class="hero revelar">
-				<h2>Esta página fue hecha especialmente para ti</h2>
-				<p>
-					Cada línea de código tiene un poquito de cariño,
-					porque eres una persona muy importante para mí.
-				</p>
+				<section class="hero revelar">
+					<h2>Esta página fue hecha especialmente para ti</h2>
+					<p>
+						Cada línea de código tiene un poquito de cariño,
+						porque eres una persona muy importante para mí.
+					</p>
 
-				<figure class="polaroid">
-					<img src="img/juntos.jpg" alt="Foto juntos" class="foto-principal">
-					<figcaption>Nosotros 💞</figcaption>
-				</figure>
-			</section>
+					<figure class="polaroid">
+						<img src="img/juntos.jpg" alt="Foto juntos" class="foto-principal">
+						<figcaption>Nosotros 💞</figcaption>
+					</figure>
+				</section>
 
-			<section class="contador revelar">
-				<h2>Tiempo que llevamos juntos</h2>
+				<section class="contador revelar">
+					<h2>Tiempo que llevamos juntos</h2>
 
-				<div id="tiempo">
-					Cargando...
-				</div>
+					<div id="tiempo">
+						Cargando...
+					</div>
 
-				<p id="detalle" class="detalle"></p>
+					<p id="detalle" class="detalle"></p>
 
-				<div class="barra" aria-hidden="true">
-					<div id="barra-relleno" class="barra-relleno"></div>
-				</div>
-				<p id="mesversario" class="mesversario"></p>
-			</section>
+					<div class="barra" aria-hidden="true">
+						<div id="barra-relleno" class="barra-relleno"></div>
+					</div>
+					<p id="mesversario" class="mesversario"></p>
+				</section>
+			</div>
 
-			<!-- Abrazo: le llega un aviso a Thiago -->
-			<section class="extra revelar" id="abrazo-sec" aria-label="Abrazo">
-				<h2>¿Necesitas un abrazo?</h2>
-				<p class="extra-sub">Tócalo y a mí me llega el aviso al instante</p>
-				<button type="button" id="btn-abrazo" class="btn-abrazo"><span>🤗</span>Mándame un abrazo</button>
-				<p id="abrazo-estado" class="extra-estado" aria-live="polite"></p>
-				<p id="abrazo-admin" class="extra-estado solo-admin"></p>
-			</section>
+			<!-- ============ 2) PARA TI ============ -->
+			<div class="grupo">
+				<h2 class="grupo-titulo revelar">Para ti</h2>
 
-			<!-- Cápsula del tiempo: mensajes con candado y cuenta regresiva -->
-			<section class="extra revelar" id="capsula-sec" aria-label="Cápsula del tiempo">
-				<h2>Cápsula del tiempo</h2>
-				<p class="extra-sub">Mensajes que se abren en nuestras fechas especiales ⏳</p>
-				<div id="capsulas"></div>
-				<div class="solo-admin">
-					<button type="button" id="btn-nueva-capsula" class="btn-mini">➕ Nueva cápsula</button>
-					<button type="button" id="btn-seed" class="btn-mini">✨ Crear 6 meses y 1 año</button>
-				</div>
-			</section>
+				<section class="frases revelar">
+					<h2>Algo para ti</h2>
+					<p id="frase" class="frase">Eres lo mejor que me ha pasado 💕</p>
+					<p class="pista">Toca la pantalla para llenarla de corazones ✨</p>
+				</section>
 
-			<!-- Estado del día, pregunta del día y planes juntos (solo los dos, con la llave 🔑) -->
-			<div id="juntos"></div>
+				<!-- Abrazo: le llega un aviso a Thiago -->
+				<section class="extra revelar" id="abrazo-sec" aria-label="Abrazo">
+					<h2>¿Necesitas un abrazo?</h2>
+					<p class="extra-sub">Tócalo y a mí me llega el aviso al instante</p>
+					<button type="button" id="btn-abrazo" class="btn-abrazo"><span>🤗</span>Mándame un abrazo</button>
+					<p id="abrazo-estado" class="extra-estado" aria-live="polite"></p>
+					<p id="abrazo-admin" class="extra-estado solo-admin"></p>
+				</section>
 
-			<section class="frases revelar">
-				<h2>Algo para ti</h2>
-				<p id="frase" class="frase">Eres lo mejor que me ha pasado 💕</p>
-				<p class="pista">Toca la pantalla para llenarla de corazones ✨</p>
-			</section>
+				<!-- Mensaje secreto: el texto se edita desde la página (botón 🔑 del pie) -->
+				<section class="extra revelar" id="secreto-sec" aria-label="Mensaje secreto">
+					<h2>Un secretito 🤫</h2>
+					<p class="extra-sub">Es solo para ti, toca el botón</p>
+					<button type="button" id="btn-secreto" class="btn-extra">Tócame 💗</button>
+					<div id="secreto-caja" class="secreto-caja">
+						<p id="secreto-texto" class="secreto-texto"></p>
+					</div>
+					<div>
+						<button type="button" id="btn-editar-secreto" class="btn-mini solo-admin">✏️ Editar textos</button>
+					</div>
+				</section>
+			</div>
+
+			<!-- ============ 3) LO QUE VIENE ============ -->
+			<div class="grupo">
+				<h2 class="grupo-titulo revelar">Lo que viene</h2>
+
+				<!-- Estado del día, pregunta del día y planes juntos (solo los dos, con la llave 🔑) -->
+				<div id="juntos"></div>
+
+				<!-- Cápsula del tiempo: mensajes con candado y cuenta regresiva -->
+				<section class="extra revelar" id="capsula-sec" aria-label="Cápsula del tiempo">
+					<h2>Cápsula del tiempo</h2>
+					<p class="extra-sub">Mensajes que se abren en nuestras fechas especiales ⏳</p>
+					<div id="capsulas"></div>
+					<div class="solo-admin">
+						<button type="button" id="btn-nueva-capsula" class="btn-mini">➕ Nueva cápsula</button>
+						<button type="button" id="btn-seed" class="btn-mini">✨ Crear 6 meses y 1 año</button>
+					</div>
+				</section>
+			</div>
 
 		</main>
 
@@ -154,6 +183,7 @@
 
 		<script src="js/fondo.js"></script>
 		<script src="js/contador.js"></script>
+		<script src="js/broma.js"></script>
 		<script type="module" src="js/extras.js"></script>
 		<script type="module" src="js/foto.js"></script>
 		<script type="module" src="js/aviso.js"></script>
