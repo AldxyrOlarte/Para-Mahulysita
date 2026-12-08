@@ -1,6 +1,6 @@
 /* =========================================================
-   Extras: fondo por hora, secreto, abrazo, cápsula del tiempo
-   (se carga después de style.css)  ->  css/extras.css
+   Extras: secreto, abrazo, cápsula del tiempo  ->  css/extras.css
+   (se carga después de style.css)  | colores: paleta frambuesa + violeta
    ========================================================= */
 
 /* ---------- Piezas comunes ---------- */
@@ -27,10 +27,10 @@
     font-size:1.05rem;
     font-weight:600;
     color:white;
-    background:linear-gradient(145deg,#ff4d98,#ff7eb6);
+    background:linear-gradient(145deg,#d6336c,#9c4dcc);
     border:none;
     border-radius:32px;
-    box-shadow:0 10px 24px rgba(255,77,152,0.35);
+    box-shadow:0 10px 24px rgba(156,77,204,0.35);
     cursor:pointer;
     transition:transform 0.2s;
 }
@@ -51,9 +51,9 @@
     font-family:inherit;
     font-size:0.85rem;
     font-weight:600;
-    color:#e0307c;
+    color:#d6336c;
     background:white;
-    border:1px solid #ffb3d1;
+    border:1px solid #e3b8d6;
     border-radius:20px;
     cursor:pointer;
 }
@@ -80,9 +80,9 @@
 .secreto-texto{
     padding:22px 20px;
     background:rgba(255,255,255,0.9);
-    color:#5a3a4a;
+    color:#4a2a40;
     border-radius:24px;
-    box-shadow:0 8px 24px rgba(255,77,152,0.25);
+    box-shadow:0 8px 24px rgba(156,77,204,0.25);
     font-family:'Dancing Script', cursive;
     font-size:1.55rem;
     font-weight:600;
@@ -97,9 +97,9 @@
     margin:14px auto 0;
     padding:20px 16px;
     background:rgba(255,255,255,0.9);
-    color:#5a3a4a;
+    color:#4a2a40;
     border-radius:26px;
-    box-shadow:0 8px 24px rgba(255,77,152,0.25);
+    box-shadow:0 8px 24px rgba(156,77,204,0.25);
 }
 .cap-icono{
     font-size:2.4rem;
@@ -117,7 +117,7 @@
 .cap-titulo{
     font-family:'Dancing Script', cursive;
     font-size:1.8rem;
-    color:#e0307c;
+    color:#d6336c;
     margin:6px 0 2px;
     line-height:1.2;
 }
@@ -133,9 +133,9 @@
 }
 .cap-cuenta div{
     padding:10px 2px 8px;
-    background:#ffe6f0;
+    background:#f6ecff;
     border-radius:14px;
-    color:#e0307c;
+    color:#d6336c;
     font-size:1.4rem;
     font-weight:600;
     line-height:1;
@@ -148,7 +148,7 @@
     font-weight:400;
     letter-spacing:1px;
     text-transform:uppercase;
-    color:#5a3a4a;
+    color:#4a2a40;
 }
 .cap-texto{
     margin-top:14px;
@@ -177,7 +177,7 @@
     align-items:center;
     justify-content:center;
     padding:16px;
-    background:rgba(60,20,50,0.55);
+    background:rgba(40,16,60,0.58);
 }
 .modal.visible{ display:flex; }
 .modal-caja{
@@ -187,7 +187,7 @@
     overflow:auto;
     padding:22px 18px;
     background:white;
-    color:#5a3a4a;
+    color:#4a2a40;
     border-radius:24px;
     text-align:left;
     box-shadow:0 20px 50px rgba(0,0,0,0.35);
@@ -195,7 +195,7 @@
 .modal-caja h3{
     font-family:'Dancing Script', cursive;
     font-size:1.9rem;
-    color:#e0307c;
+    color:#d6336c;
     margin-bottom:10px;
 }
 .modal-caja label{
@@ -212,9 +212,9 @@
     padding:10px 12px;
     font-family:inherit;
     font-size:1rem;
-    color:#5a3a4a;
-    background:#fff7fa;
-    border:1px solid #ffb3d1;
+    color:#4a2a40;
+    background:#fbf5ff;
+    border:1px solid #e3b8d6;
     border-radius:12px;
 }
 .modal-caja textarea{ resize:vertical; }
@@ -240,13 +240,13 @@
 }
 .m-ok{
     color:white;
-    background:linear-gradient(145deg,#ff4d98,#ff7eb6);
+    background:linear-gradient(145deg,#d6336c,#9c4dcc);
     border:none;
 }
 .m-cancelar{
-    color:#e0307c;
+    color:#d6336c;
     background:white;
-    border:1px solid #ffb3d1;
+    border:1px solid #e3b8d6;
 }
 .m-botones button:disabled{ opacity:0.6; }
 
@@ -262,7 +262,7 @@
     color:white;
     font-weight:600;
     text-align:center;
-    background:linear-gradient(145deg,#ff4d98,#ff7eb6);
+    background:linear-gradient(145deg,#d6336c,#9c4dcc);
     border-radius:24px;
     box-shadow:0 10px 26px rgba(0,0,0,0.3);
     opacity:0;
@@ -291,10 +291,5 @@
 
 @media (min-width:700px){
     .cap-cuenta div{ font-size:1.6rem; }
-
-    /* Siete botones en el menú (con "Sorpresas" e "Historia") */
-    nav ul{
-        grid-template-columns:repeat(7, 1fr);
-        max-width:1000px;
-    }
+    /* El menú de 7 botones ahora se acomoda en css/orden.css */
 }
