@@ -26,7 +26,7 @@
     aspect-ratio:1 / 1;
     object-fit:cover;
     border-radius:3px;
-    background:#ffe6f0;
+    background:#ffe3ec;
 }
 .foto-flotante::after{
     content:"📸";
@@ -45,9 +45,9 @@
     font-family:'Poppins', Arial, sans-serif;
     font-size:0.65rem;
     font-weight:600;
-    background:#ff4d98;
+    background:#d6336c;
     border-radius:12px;
-    box-shadow:0 4px 10px rgba(255,77,152,0.5);
+    box-shadow:0 4px 10px rgba(214,51,108,0.5);
     animation:latido 1.4s ease-in-out infinite;
 }
 @keyframes foto-flota{
@@ -66,7 +66,7 @@
     justify-content:center;
     gap:6px;
     padding:16px;
-    background:rgba(40,10,40,0.62);
+    background:rgba(36,12,56,0.64);
     -webkit-backdrop-filter:blur(6px);
     backdrop-filter:blur(6px);
 }
@@ -84,7 +84,7 @@
     width:100%;
     max-width:min(86vw, 420px);
     padding:12px 12px 16px;
-    color:#5a3a4a;
+    color:#4a2a40;
     text-align:center;
     background:white;
     border-radius:8px;
@@ -108,7 +108,7 @@
     height:auto;
     max-height:58vh;
     object-fit:contain;
-    background:#fff3f8;
+    background:#fbf5ff;
     border-radius:4px;
 }
 .foto-etiqueta{
@@ -117,7 +117,7 @@
     font-weight:600;
     letter-spacing:1.5px;
     text-transform:uppercase;
-    color:#e0307c;
+    color:#d6336c;
 }
 .foto-texto{
     margin-top:4px;
@@ -185,10 +185,10 @@
     max-width:420px;
     margin:0 auto;
     padding:20px 16px;
-    color:#5a3a4a;
+    color:#4a2a40;
     background:rgba(255,255,255,0.9);
     border-radius:26px;
-    box-shadow:0 8px 24px rgba(255,77,152,0.25);
+    box-shadow:0 8px 24px rgba(156,77,204,0.25);
 }
 .foto-prev{
     display:block;
@@ -196,7 +196,7 @@
     max-height:300px;
     margin:0 auto 14px;
     object-fit:contain;
-    background:#fff3f8;
+    background:#fbf5ff;
     border-radius:16px;
 }
 .foto-nota-input{
@@ -206,9 +206,9 @@
     padding:10px 12px;
     font-family:inherit;
     font-size:1rem;
-    color:#5a3a4a;
-    background:#fff7fa;
-    border:1px solid #ffb3d1;
+    color:#4a2a40;
+    background:#fbf5ff;
+    border:1px solid #e3b8d6;
     border-radius:12px;
 }
 .foto-caja .btn-extra{
@@ -230,7 +230,7 @@
     font-weight:600;
     line-height:1.2;
     color:white;
-    background:#e0307c;
+    background:#a8244f;
     border:2px solid white;
     border-radius:12px;
     box-shadow:0 3px 8px rgba(0,0,0,0.25);
