@@ -11,7 +11,7 @@
         tarde: "Buenas tardes, mi amor 🌅",
         noche: "Buenas noches, mi amor 🌙"
     };
-    var COLOR_TEMA = { amanecer: "#ff9a8b", dia: "#ff4d98", tarde: "#ff6f61", noche: "#3b1d5a" };
+    var COLOR_TEMA = { amanecer: "#ff8a65", dia: "#d6336c", tarde: "#ff6f4d", noche: "#1b1650" };
 
     function momentoActual() {
         var forzado = "";
