@@ -1,0 +1,110 @@
+/* =========================================================
+   Ruleta de citas  ->  css/ruleta.css
+   ========================================================= */
+
+.ruleta-marco{
+    position:relative;
+    width:min(78vw, 300px);
+    margin:8px auto 0;
+}
+
+/* Flechita fija arriba que señala el premio */
+.ruleta-flecha{
+    position:absolute;
+    top:-14px;
+    left:50%;
+    z-index:3;
+    font-size:2rem;
+    line-height:1;
+    color:var(--rosa-oscuro);
+    transform:translateX(-50%);
+    filter:drop-shadow(0 3px 4px rgba(0,0,0,0.3));
+}
+
+.rueda{
+    position:relative;
+    width:100%;
+    aspect-ratio:1 / 1;
+    border-radius:50%;
+    border:6px solid white;
+    box-shadow:0 12px 30px rgba(156,77,204,0.4);
+    background:conic-gradient(
+        #d6336c 0 45deg,
+        #ff9ebb 45deg 90deg,
+        #9c4dcc 90deg 135deg,
+        #cdb0ff 135deg 180deg,
+        #ff6b8b 180deg 225deg,
+        #ffb199 225deg 270deg,
+        #b57bff 270deg 315deg,
+        #ffc2da 315deg 360deg
+    );
+    transition:transform 4.6s cubic-bezier(.12,.7,.1,1);
+}
+
+.rueda span{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    font-size:1.9rem;
+    line-height:0;
+    text-align:center;
+}
+
+.rueda span i{
+    position:absolute;
+    left:-0.6em;
+    top:-0.6em;
+    font-style:normal;
+    filter:drop-shadow(0 2px 3px rgba(0,0,0,0.25));
+}
+
+/* Centro de la ruleta */
+.rueda-centro{
+    position:absolute;
+    top:50%;
+    left:50%;
+    z-index:2;
+    width:54px;
+    height:54px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.6rem;
+    background:white;
+    border-radius:50%;
+    box-shadow:0 4px 12px rgba(0,0,0,0.25);
+    transform:translate(-50%,-50%);
+}
+
+.ruleta-btn:disabled{
+    opacity:0.6;
+}
+
+.ruleta-resultado{
+    min-height:4.2em;
+    margin:18px auto 0;
+    max-width:380px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Dancing Script', cursive;
+    font-size:clamp(1.5rem, 6vw, 2rem);
+    font-weight:700;
+    line-height:1.25;
+    color:var(--rosa-oscuro);
+}
+
+.ruleta-resultado.nuevo{
+    animation:ruleta-pop 0.6s cubic-bezier(.2,1.4,.4,1);
+}
+
+@keyframes ruleta-pop{
+    from{ opacity:0; transform:scale(0.6); }
+    to{ opacity:1; transform:scale(1); }
+}
+
+@media (prefers-reduced-motion:reduce){
+    .rueda{ transition:none !important; }
+}
