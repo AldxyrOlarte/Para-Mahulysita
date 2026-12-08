@@ -113,6 +113,16 @@
     font-weight:300;
 }
 
+.mu-dedic{
+    margin-top:6px;
+    min-height:1.2em;
+    padding:0 6px;
+    font-size:0.8rem;
+    font-style:italic;
+    line-height:1.35;
+    color:#9c4dcc;
+}
+
 .mu-prog-fila{
     display:flex;
     align-items:center;
@@ -152,6 +162,19 @@
 }
 
 .mu-btn:active{ transform:scale(0.92); }
+
+.mu-mini{
+    width:36px;
+    height:36px;
+    font-size:0.9rem;
+    opacity:0.55;
+}
+
+.mu-mini.activo{
+    opacity:1;
+    color:white;
+    background:#d6336c;
+}
 
 .mu-play{
     width:54px;
