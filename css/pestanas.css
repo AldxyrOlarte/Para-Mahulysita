@@ -58,23 +58,23 @@ html[data-momento="noche"] .pestanas{
 html[data-momento="noche"] .pestana{ color:#ffc2da; }
 html[data-momento="noche"] .pestana.activa{ color:white; }
 
-/* ---------- Mostrar un solo bloque ---------- */
-.js .grupo{ display:none; margin-top:22px; }
-.js .grupo.activo{
+/* ---------- Mostrar un solo bloque (solo cuando pestanas.js está funcionando) ---------- */
+.con-pestanas .grupo{ display:none; margin-top:22px; }
+.con-pestanas .grupo.activo{
     display:block;
     animation:grupo-entra 0.45s cubic-bezier(.2,.8,.2,1) both;
 }
-.js .grupo-titulo{ display:none; }
-.js .grupo > .grupo-titulo + section,
-.js .grupo > .grupo-titulo + #juntos{ margin-top:0; }
+.con-pestanas .grupo-titulo{ display:none; }
+.con-pestanas .grupo > .grupo-titulo + section,
+.con-pestanas .grupo > .grupo-titulo + #juntos{ margin-top:0; }
 
 @keyframes grupo-entra{
     from{ opacity:0; transform:translateY(14px); }
     to{ opacity:1; transform:none; }
 }
 
-/* Sin JavaScript: se ven todos los bloques y la barra no hace falta */
-html:not(.js) .pestanas{ display:none; }
+/* Si pestanas.js no carga, se ven todos los bloques juntos y la barra se oculta */
+html:not(.con-pestanas) .pestanas{ display:none; }
 
 /* ---------- Más compacto en celular ---------- */
 @media (max-width:699px){
