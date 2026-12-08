@@ -1,0 +1,112 @@
+/* =========================================================
+   Paleta nueva  ->  css/colores.css   (cargar al FINAL de todos los css)
+   Frambuesa + violeta + durazno. Cubre las 4 horas del día.
+   Para volver al rosa de antes: quita el <link> de este archivo.
+   ========================================================= */
+
+:root{
+    --rosa:#d6336c;
+    --rosa-suave:#ff6b8b;
+    --rosa-oscuro:#a8244f;
+    --rosa-claro:#ffe3ec;
+    --rosa-fondo:#fff1f4;
+    --lila:#9c4dcc;
+    --durazno:#ffb199;
+    --texto:#4a2a40;
+    --sombra:0 8px 24px rgba(214,51,108,0.25);
+}
+
+/* Pantalla de bienvenida y broma */
+.intro{
+    background:linear-gradient(160deg,#d6336c,#ff6b8b 55%,#b57bff);
+}
+
+/* Títulos de sección: degradado frambuesa -> violeta */
+section h2{
+    background:linear-gradient(90deg,var(--rosa),var(--lila));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+    padding-bottom:4px;
+}
+
+/* Sombras que estaban en rosa chicle */
+header{ box-shadow:0 10px 30px rgba(168,36,79,0.4); }
+.polaroid{ box-shadow:0 14px 32px rgba(214,51,108,0.35); }
+.polaroid:hover{ box-shadow:0 18px 40px rgba(156,77,204,0.45); }
+.caja-tiempo{ box-shadow:0 4px 14px rgba(156,77,204,0.2); }
+.barra{ background:rgba(214,51,108,0.16); }
+.barra-relleno{
+    background:linear-gradient(90deg,var(--durazno),var(--rosa-suave),var(--rosa),var(--lila));
+    background-size:200% 100%;
+}
+
+/* ---------- Amanecer: 5:00 - 8:59 (durazno y coral) ---------- */
+html[data-momento="amanecer"] body{
+    background:linear-gradient(160deg,#fff4e6,#ffe8d9 45%,#ffe0ec);
+    background-attachment:fixed;
+}
+html[data-momento="amanecer"] header{
+    background-image:linear-gradient(120deg,#ff8a65,#ff6b8b,#ffb347,#ff6b8b);
+}
+html[data-momento="amanecer"] .fondo span:nth-child(1){ background:#ffd9a8; }
+html[data-momento="amanecer"] .fondo span:nth-child(2){ background:#ffb8c9; }
+html[data-momento="amanecer"] .fondo span:nth-child(3){ background:#fff0b8; }
+html[data-momento="amanecer"] footer{
+    background:linear-gradient(160deg,#7a2e4a,#b04a62 55%,#963f57);
+}
+
+/* ---------- Día: 9:00 - 16:59 (frambuesa y lavanda) ---------- */
+html[data-momento="dia"] body{
+    background:linear-gradient(160deg,#fff1f4,#f6ecff 50%,#ffe3ec);
+    background-attachment:fixed;
+}
+html[data-momento="dia"] header{
+    background-image:linear-gradient(120deg,#d6336c,#ff6b8b,#9c4dcc,#d6336c);
+}
+html[data-momento="dia"] .fondo span:nth-child(1){ background:#ffb3c7; }
+html[data-momento="dia"] .fondo span:nth-child(2){ background:#c9a7ff; }
+html[data-momento="dia"] .fondo span:nth-child(3){ background:#ffd0b5; }
+html[data-momento="dia"] footer{
+    background:linear-gradient(160deg,#3d1a6b,#7b2d8e 55%,#5a2380);
+}
+
+/* ---------- Tarde: 17:00 - 19:59 (atardecer) ---------- */
+html[data-momento="tarde"] body{
+    background:linear-gradient(160deg,#ffe4cf,#ffd0dc 45%,#e5c8ff);
+    background-attachment:fixed;
+}
+html[data-momento="tarde"] header{
+    background-image:linear-gradient(120deg,#ff6f4d,#d6336c,#8e44d6,#ff6f4d);
+}
+html[data-momento="tarde"] .fondo span:nth-child(1){ background:#ffb38a; }
+html[data-momento="tarde"] .fondo span:nth-child(2){ background:#ff9eb8; }
+html[data-momento="tarde"] .fondo span:nth-child(3){ background:#c9a0ff; }
+html[data-momento="tarde"] footer{
+    background:linear-gradient(160deg,#4a1a5c,#8a2a6e 55%,#6a2266);
+}
+
+/* ---------- Noche: 20:00 - 4:59 (índigo y magenta) ---------- */
+html[data-momento="noche"]{
+    --texto:#ece8ff;
+    --rosa:#ff8fb1;
+    --rosa-oscuro:#ffa9c3;
+    --lila:#b99bff;
+}
+html[data-momento="noche"] body{
+    background:linear-gradient(160deg,#0b0f2e,#1b1650 45%,#2a1760);
+    background-attachment:fixed;
+}
+html[data-momento="noche"] header{
+    background-image:linear-gradient(120deg,#b02a62,#d6336c,#8a3fc0,#b02a62);
+}
+html[data-momento="noche"] .fondo span:nth-child(1){ background:#4b3fc0; }
+html[data-momento="noche"] .fondo span:nth-child(2){ background:#a43fb5; }
+html[data-momento="noche"] .fondo span:nth-child(3){ background:#2a6fa8; }
+html[data-momento="noche"] .caja-tiempo{ color:#d6336c; }
+html[data-momento="noche"] .caja-tiempo small{ color:#4a2a40; }
+html[data-momento="noche"] .detalle{ color:#ffc2da; }
+html[data-momento="noche"] footer{
+    background:linear-gradient(160deg,#1d0f45,#4a2a86 55%,#341c66);
+}
