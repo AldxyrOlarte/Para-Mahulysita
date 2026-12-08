@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-		<meta name="theme-color" content="#ff4d98">
+		<meta name="theme-color" content="#d6336c">
 		<title>Para Mahulysita ❤️</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +17,8 @@
 		<!-- NUEVOS: orden de la portada y broma de entrada -->
 		<link rel="stylesheet" href="css/orden.css">
 		<link rel="stylesheet" href="css/broma.css">
+		<link rel="stylesheet" href="css/ruleta.css">
+		<link rel="stylesheet" href="css/colores.css">
 
 		<script>
 			(function () {
@@ -159,6 +161,19 @@
 				<!-- Estado del día, pregunta del día y planes juntos (solo los dos, con la llave 🔑) -->
 				<div id="juntos"></div>
 
+				<!-- Ruleta de citas: gira y te dice qué plan hacer hoy -->
+				<section class="extra revelar" id="ruleta-sec" aria-label="Ruleta de citas">
+					<h2>¿Qué hacemos hoy?</h2>
+					<p class="extra-sub">Gira la ruleta y que el destino decida 🎡</p>
+					<div class="ruleta-marco">
+						<div class="ruleta-flecha" aria-hidden="true">▼</div>
+						<div class="rueda" id="rueda" aria-hidden="true"></div>
+						<div class="rueda-centro" aria-hidden="true">💗</div>
+					</div>
+					<p id="ruleta-resultado" class="ruleta-resultado" aria-live="polite"></p>
+					<button type="button" id="ruleta-btn" class="btn-extra ruleta-btn">Girar 🎡</button>
+				</section>
+
 				<!-- Cápsula del tiempo: mensajes con candado y cuenta regresiva -->
 				<section class="extra revelar" id="capsula-sec" aria-label="Cápsula del tiempo">
 					<h2>Cápsula del tiempo</h2>
@@ -184,6 +199,7 @@
 		<script src="js/fondo.js"></script>
 		<script src="js/contador.js"></script>
 		<script src="js/broma.js"></script>
+		<script src="js/ruleta.js"></script>
 		<script type="module" src="js/extras.js"></script>
 		<script type="module" src="js/foto.js"></script>
 		<script type="module" src="js/aviso.js"></script>
