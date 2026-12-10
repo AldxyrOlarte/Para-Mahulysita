@@ -1,0 +1,63 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,sans-serif;color:#fff;background:#2a0f3a;overflow:hidden}
+#cine{position:relative;height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:center;overflow:hidden;
+  background:linear-gradient(#1d0b33,#6b1f5c 65%,#d6336c)}
+.volver{position:fixed;top:12px;left:12px;z-index:9;color:#fff;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:20px;background:#ffffff26}
+.cielo{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffd6e7 1px,transparent 2px);background-size:90px 110px,140px 170px;background-position:0 0,40px 60px;opacity:.55}
+.luna{position:absolute;top:14px;right:18px;width:52px;height:52px;border-radius:50%;box-shadow:-14px 8px 0 0 #ffe9a8;transform:translate(8px,-4px)}
+.texto{position:relative;text-align:center;padding:68px 20px 0;max-width:560px;min-height:34%}
+h1{font-family:'Dancing Script',cursive;font-size:clamp(1.9rem,8vw,3rem);line-height:1.15;margin-bottom:10px}
+#linea{font-size:clamp(.95rem,4vw,1.15rem);line-height:1.5;white-space:pre-line}
+#contador{margin-top:10px;font-weight:600;color:#ffe9a8}
+.aparece{animation:aparece .6s both}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}}
+
+.escenario{position:relative;flex:1;width:100%;max-width:600px;min-height:0}
+.escenario::after{content:"";position:absolute;left:-50%;right:-50%;bottom:0;height:18px;background:#3d1240}
+.personaje{position:absolute;bottom:12px;width:min(44%,230px,30vh);z-index:2;text-align:center;opacity:0;transition:left 1s,opacity .6s}
+.personaje svg{display:block;width:100%;overflow:visible}
+.cuerpo{transform-origin:50% 95%;animation:respira 2.4s ease-in-out infinite}
+.nombre{position:absolute;top:-14px;left:0;right:0;font-weight:600;font-size:.85rem}
+.el{left:-50%}.ella{left:105%}
+@keyframes respira{50%{transform:scaleY(1.025)}}
+.parpadeo{transform-origin:100px 102px;animation:parpadeo 3.5s infinite}
+@keyframes parpadeo{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.ojos-amor,.lengua{display:none}
+
+[data-escena="1"] .el{left:27%;opacity:1}
+[data-escena="2"] .ella{left:27%;opacity:1}
+[data-escena="2"] .lengua,[data-escena="6"] .ella .lengua{display:block}
+[data-escena="3"] .el,[data-escena="4"] .el,[data-escena="5"] .el,[data-escena="6"] .el{left:3%;opacity:1}
+[data-escena="3"] .ella,[data-escena="4"] .ella,[data-escena="5"] .ella,[data-escena="6"] .ella{left:53%;opacity:1}
+[data-escena="3"] .el .ojos-amor{display:block}
+[data-escena="3"] .el .ojos-normales,[data-escena="7"] .ojos-normales{display:none}
+[data-escena="3"] .el .cuerpo{animation:latido .6s infinite}
+@keyframes latido{50%{transform:scale(1.07)}}
+[data-escena="4"] .el .cuerpo{animation:tropiezo 1.8s .3s forwards}
+@keyframes tropiezo{25%{transform:translateX(12%) rotate(-8deg)}45%{transform:translate(24%,-12%) rotate(25deg)}70%,100%{transform:translate(8%,-25%) rotate(90deg)}}
+[data-escena="7"] .el{left:10%;opacity:1}
+[data-escena="7"] .ella{left:46%;opacity:1}
+[data-escena="7"] .ojos-amor{display:block}
+[data-escena="7"] .el .cuerpo{animation:juntitos-a 2s ease-in-out infinite}
+[data-escena="7"] .ella .cuerpo{animation:juntitos-b 2s ease-in-out infinite}
+@keyframes juntitos-a{50%{transform:rotate(6deg)}}
+@keyframes juntitos-b{50%{transform:rotate(-6deg)}}
+
+.golpe{position:absolute;left:30%;bottom:45%;font-size:1.8rem;font-weight:600;opacity:0;z-index:3}
+[data-escena="4"] .golpe{animation:golpe 1.2s 1.3s both}
+@keyframes golpe{0%{opacity:0;transform:scale(.2)}30%,80%{opacity:1;transform:scale(1.15) rotate(-8deg)}100%{opacity:1}}
+.corazon{position:absolute;left:18%;bottom:24%;font-size:2.6rem;z-index:3;opacity:0}
+[data-escena="5"] .corazon{animation:volar 2s .4s both}
+@keyframes volar{0%{opacity:0;left:18%;bottom:24%}15%{opacity:1}55%{bottom:85%;transform:scale(1.6) rotate(25deg)}100%{opacity:1;left:69%;bottom:20%}}
+[data-escena="6"] .corazon{opacity:1;left:69%;bottom:20%;animation:latido .8s infinite}
+[data-escena="7"] .corazon{opacity:1;left:calc(50% - 1.8rem);bottom:70%;font-size:3.4rem;animation:latido .8s infinite}
+
+.botones{position:relative;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:18px 16px calc(22px + env(safe-area-inset-bottom));min-height:96px;align-items:center}
+button{font:600 1rem Poppins,sans-serif;border:0;border-radius:30px;padding:13px 26px;cursor:pointer;background:#fff;color:#c2255c;box-shadow:0 5px 18px #0005}
+button:disabled{opacity:.35}
+#devolver{display:none;background:#ffffff30;color:#fff;transition:transform .25s}
+[data-escena="6"] #devolver{display:block}
+.lluvia{position:fixed;top:-40px;z-index:8;pointer-events:none;animation:caer 4s linear forwards}
+@keyframes caer{to{transform:translateY(110vh) rotate(360deg)}}
+.escenario{pointer-events:none}
+.botones{z-index:5}
