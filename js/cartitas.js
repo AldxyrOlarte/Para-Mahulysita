@@ -11,23 +11,23 @@
     var CARTITAS = [
         {
             e: "😢", t: "Cuando estés triste",
-            m: "Ven aquí, mi vida.\nSi hoy el día pesa, acuérdate de que no lo cargas sola.\nRespira, tómate un ratito y piensa en cuánto te quiero.\nTodo pasa, y yo me quedo contigo. 💗"
+            m: "Amorr recuerda aquellos pequeños detalles, aquellas sonrisas y aquellos momentos, recuerda y sonrie porque apesar de las cosas malas thiago te va amar y te elegira siempree🥹💗"
         },
         {
             e: "🥺", t: "Cuando me extrañes",
-            m: "Yo también te extraño, más de lo que te imaginas.\nCierra los ojos un segundito: ya te mandé un abrazo gigante.\nPresiona el botón de abrazo y me llega el aviso al instante. 🤗"
+            m: "Negraa yo tambienn te extrañoo un montonassooo amorshitoo.\nCierra los ojos un segundito: Y imagina que te abrazo que te beso en la frente y no te sueltoo 💞.\nPresiona el botón de abrazo y me llega el aviso al instante. 🤗"
         },
         {
             e: "🌙", t: "Cuando no puedas dormir",
-            m: "Ponte cómoda, apaga las luces y piensa en algo bonito.\nImagina que estoy a tu lado diciéndote que todo está bien.\nDuerme tranquila, mañana también estoy contigo. 🌙"
+            m: "Amorr pongase comoda, apaga las luces, cierra los ojos y luego piensa en algo bonitoo🥹.\nImagina que estoy a tu lado diciéndote que todo esta bien y que estare ahi contigoou negra.\nDuerme tranquila, mañana también estare dispuesto a estar contigoo. 🌙"
         },
         {
             e: "😤", t: "Cuando estés enojada conmigo",
-            m: "Primero: perdón si fui yo.\nSegundo: te quiero aunque estemos enojados.\nHablemos con calma, que lo nuestro vale más que cualquier discusión. 💕"
+            m: "Primeramente perdon: perdón si no fui Yo, por perder el control o cometer un error.\nSegundo: Te quieroo un monton aunque estes enojada conmigo.\nHablemolos con calma, quee lo nuestro vale mas que cualquier discusionn mi niña💕"
         },
         {
             e: "😂", t: "Cuando necesites reír",
-            m: "Recuerda esa vez que nos reímos sin parar.\nSi no te acuerdas de cuál, tranquila: ya habrá otra.\nY si no, aquí estoy para hacerte reír con mis cosas raras. 🤪"
+            m: "(esperoo te riass negra) —Amor, acabo de leer una noticia súper preocupante en internet. —¿Qué pasó? —Dicen que hay una nueva ley que prohíbe tener cosas tan ricas escondidas en la casa sin compartirlas. —¿Y qué tenemos escondido nosotros?. —Pues no sé… tú dime a qué hora te quitas esa ropa para no meternos en problemas con la justicia."
         }
     ];
 
